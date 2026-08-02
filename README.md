@@ -1,139 +1,186 @@
-# Hi there, I'm Shiza Arshad 👋
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1e3c72,50:2563eb,100:38bdf8&text=Shiza%20Arshad&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Web%20Developer%20%7C%20Building%20Clean%2C%20Scalable%20Web%20Apps&descAlignY=58&descSize=20" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&width=600&lines=Full+Stack+Web+Developer;Clean+%26+Scalable+Code+Advocate;React+%7C+Next.js+%7C+FastAPI+Enthusiast;Turning+Ideas+into+Shipped+Products)](https://git.io/typing-svg)
+<h1 align="center"> Hey, I'm Shiza Arshad! 👋</h1>
+
+<h3 align="center">
+Full Stack Web Developer | React, Next.js & FastAPI Enthusiast | IT Graduate 2026
+</h3>
+
+<p align="center">
+I build clean, fast, and user-focused web applications — from the database to the interface. Turning theory into shipped products.
+</p>
+
+<p align="center">
+  <a href="https://github.com/sheezaarshad789-coder">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/shiza-arshad">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sheezaarshad789@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/sheezaarshad789-coder">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<!-- Typing SVG Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=4169E1&center=true&vCenter=true&width=800&height=65&lines=Full+Stack+Web+Developer;React+%26+Next.js+Specialist;Python+%26+FastAPI+Backend+Developer;Turning+Ideas+into+Scalable+Products;Always+Learning+%26+Building;Problem+Solver+%7C+Tech+Enthusiast" alt="Typing SVG" />
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Full Stack Web Developer** passionate about building clean, fast, and user-focused web applications — from the database to the interface. As a **2026 IT graduate**, I've spent the last year turning theory into shipped products and real-world solutions.
+I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion for building clean, scalable, and user-focused web applications. Over the last year, I've transformed my theoretical knowledge into practical, shipped products.
+
+🎯 **My Mission**: To craft robust digital solutions that make a real impact. I'm constantly exploring new technologies and aiming to contribute to projects that challenge and grow my skills.
 
 > *"I care most about writing maintainable code and designing systems that don't fall over as they scale."*
 
-Currently deepening my full-stack skills at **MN Tech Academy**. Open to collaborating with developers, founders, and teams working on impactful web products.
-
-📍 **Location:** Sialkot, Punjab, Pakistan  
-📧 **Email:** sheezaarshad789@gmail.com  
-🔗 **Portfolio:** [github.com/sheezaarshad789-coder](https://github.com/sheezaarshad789-coder)  
-💼 **LinkedIn:** [linkedin.com/in/shiza-arshad](https://linkedin.com/in/shiza-arshad)
-
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-### Frontend Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+### **Frontend Technologies**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-### Backend & APIs
+### **Backend & APIs**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+### **Databases**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Mobile Development
+### **Mobile Development**
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
-### Tools & Platforms
+### **Tools & Platforms**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ---
 
-## 💼 Professional Experience
+## 🎓 What I'm Currently Learning & Building
 
-### 💻 Web Development Intern
-**NayaQadam** | Karachi, Pakistan  
-*April 2026 - May 2026 (2 months)*
-
-- Built and styled responsive web pages using HTML, CSS, and JavaScript, converting design mockups into functional front-end markup resulting in consistent, mobile-friendly layouts.
-- Developed server-side functionality using Core PHP and MySQL, implementing forms and database queries that powered core site CRUD features.
-- Collaborated with the development team to deliver assigned features on schedule with zero missed deadlines.
+- **Full Stack Web Development** at **MN Tech Academy**
+- Advanced patterns in **React** and **Next.js**
+- Building production-ready applications with **FastAPI**
+- Exploring **System Design** and **Software Architecture**
 
 ---
 
-## 🏆 Key Projects
+## 💼 Experience
 
-### 🛒 Multi-Vendor Grocery App
-> *Refactored a multi-vendor grocery application into a modular architecture for improved maintainability and scalability.*
+### **NayaQadam - Web Development Intern**
+**April 2026 - May 2026** | Karachi, Pakistan
 
-### 🛍️ Full E-Commerce Platform
-> *Built a complete e-commerce solution from scratch featuring a custom admin panel for seamless store management.*
-
-### 🌐 Live Web Projects
-> *Contributed to real-world production web applications during internship, implementing responsive designs and backend functionality.*
+- **Built and styled responsive web pages** using HTML, CSS, and JavaScript by converting design mockups into functional front-end markup.
+- **Developed server-side functionality** using Core PHP and MySQL by building forms and handling database queries, resulting in working CRUD features.
+- **Collaborated with the development team** to deliver assigned features on schedule, with no missed deadlines.
 
 ---
 
-## 📊 GitHub Analytics
+## 🏆 Featured Projects
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sheezaarshad789-coder&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sheezaarshad789-coder&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheezaarshad789-coder&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+### **Multi-Vendor Grocery App (Refactoring)**
+- Refactored a multi-vendor grocery application into a modular architecture.
+- Improved code maintainability, scalability, and performance.
+- **Tech Stack**: React, Node.js, PostgreSQL
 
 ---
 
-## 🎯 Current Focus
-
-- 🚀 Deepening full-stack skills at **MN Tech Academy**
-- 📝 Sharing my build process and learnings with the developer community
-- 🔨 Building scalable web applications with **React, Next.js & FastAPI**
-- 📚 Exploring advanced software architecture and database design patterns
+### **Custom E-Commerce Platform**
+- Built a full-featured e-commerce platform from scratch.
+- Developed a custom admin panel for complete store management.
+- **Tech Stack**: Next.js, FastAPI, PostgreSQL
 
 ---
 
-## 🤝 Let's Connect!
+## 🎓 Education
 
-I'm always excited to connect with fellow developers, founders, and teams working on innovative web products. Let's chat about:
+| **Institution** | **Program** | **Duration** |
+|----------------|-------------|--------------|
+| University of Sialkot | BS Information Technology | 2022 - 2026 |
+| MN Tech Academy | Full Stack Web Development | 2026 - Present |
 
-- 💡 Stack choices and architecture decisions
-- 🚀 What you're building next
-- 🤝 Collaboration opportunities
+---
 
-<div align="center">
-  <a href="mailto:sheezaarshad789@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/shiza-arshad">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+## 🎯 Goals & Aspirations
+
+### **Short-Term Goals (2026-2027)**
+- [ ] Master the **Full Stack** with modern frameworks
+- [ ] Contribute to **open-source projects**
+- [ ] Build a strong **freelance portfolio**
+
+### **Long-Term Vision**
+- 🌟 Become a **Senior Full Stack Developer**
+- 🚀 Lead and mentor development teams
+- 🤝 Build a network of like-minded developers
+- 💡 Create products that solve real-world problems
+
+---
+
+## 🌟 Skills & Competencies
+
+### **Core Skills**
+- **Frontend**: React, Next.js, JavaScript, HTML5, CSS3
+- **Backend**: FastAPI, Python, Core PHP
+- **Databases**: PostgreSQL, MySQL, Supabase
+- **Mobile**: Kotlin, Jetpack Compose
+- **Tools**: Git, GitHub, REST APIs
+
+### **Soft Skills**
+- 📝 **Problem-Solving** - Analytical and detail-oriented
+- 🗣️ **Communication** - Clear and effective in English & Urdu
+- 🤝 **Team Collaboration** - Strong team player
+- ⏰ **Time Management** - Efficient and deadline-driven
+
+---
+
+## 🤝 Let's Connect & Collaborate!
+
+I'm excited about:
+- **Freelance Projects** - Web development and architecture
+- **Collaborations** - Interesting projects and open-source contributions
+- **Networking** - Connecting with developers, founders, and teams
+
+### 📬 Reach Out!
+<p align="center">
   <a href="https://github.com/sheezaarshad789-coder">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-</div>
-
----
-
-## 📈 Visitor Count
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sheezaarshad789-coder&color=6C63FF&style=flat-square" alt="Profile Views" />
-</div>
+  <a href="https://www.linkedin.com/in/shiza-arshad">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sheezaarshad789@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <div align="center">
-  <i>⚡ "Writing maintainable code and designing systems that don't fall over as they scale"</i>
+
+### 💬 Always happy to talk stack choices, architecture, or what I'm building next!
+
+*"The best way to predict the future is to create it."*
+
+**⭐ If you like this profile, feel free to star it!**
+
 </div>
-
-<div align="center">
-  <i>💻 Built with ❤️ and lots of ☕</i>
-</div>
-
----
-
-*Last updated: July 2026*
