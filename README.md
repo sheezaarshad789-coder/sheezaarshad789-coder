@@ -1,15 +1,15 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1e3c72,50:2563eb,100:38bdf8&text=Shiza%20Arshad&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Web%20Developer%20%7C%20Building%20Clean%2C%20Scalable%20Web%20Apps&descAlignY=58&descSize=20" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:800000,70:ee99ac,100:ffffff&text=Shiza%20Arshad&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Web%20Developer%20%7C%20Building%20Clean%2C%20Scalable%20Web%20Apps&descAlignY=58&descSize=20" />
 </p>
 
 <h1 align="center"> Hey, I'm Shiza Arshad! 👋</h1>
 
 <h3 align="center">
-Full Stack Web Developer | React, Next.js & FastAPI Enthusiast | IT Graduate 2026
+Full Stack Web Developer | React, Next.js & FastAPI Enthusiast | GCUF Graduate 2026
 </h3>
 
 <p align="center">
-I build clean, fast, and user-focused web applications — from the database to the interface. Turning theory into shipped products.
+I build clean, fast, and user-focused web applications — offering both specialized Front-End solutions and complete End-to-End Full-Stack development.
 </p>
 
 <p align="center">
@@ -31,18 +31,18 @@ I build clean, fast, and user-focused web applications — from the database to 
 
 <!-- Typing SVG Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=4169E1&center=true&vCenter=true&width=800&height=65&lines=Full+Stack+Web+Developer;React+%26+Next.js+Specialist;Python+%26+FastAPI+Backend+Developer;Turning+Ideas+into+Scalable+Products;Always+Learning+%26+Building;Problem+Solver+%7C+Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=800000&center=true&vCenter=true&width=800&height=65&lines=Full+Stack+Web+Developer;React+%26+Next.js+Specialist;Python+%26+FastAPI+Backend+Developer;Turning+Ideas+into+Scalable+Products;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion for building clean, scalable, and user-focused web applications. Over the last year, I've transformed my theoretical knowledge into practical, shipped products.
+I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College University, Faisalabad (GCUF)**. I specialize in crafting seamless user interfaces as a Front-End Developer while also managing complete backend architectures for full-stack projects.
 
-🎯 **My Mission**: To craft robust digital solutions that make a real impact. I'm constantly exploring new technologies and aiming to contribute to projects that challenge and grow my skills.
+🎯 **My Mission**: To build robust, high-performance digital solutions that deliver exceptional user experiences. Whether it's crafting a pixel-perfect front-end interface or connecting complete backend systems, I build software that scales.
 
-> *"I care most about writing maintainable code and designing systems that don't fall over as they scale."*
+> *"I am dedicated to writing clean, maintainable code and designing systems that scale gracefully, focusing on user experience and architectural integrity."*
 
 ---
 
@@ -60,12 +60,12 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### **Databases**
+### **Databases & Cloud**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### **Mobile Development**
+### **Additional Technologies**
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
@@ -78,10 +78,10 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 
 ## 🎓 What I'm Currently Learning & Building
 
-- **Full Stack Web Development** at **MN Tech Academy**
 - Advanced patterns in **React** and **Next.js**
 - Building production-ready applications with **FastAPI**
 - Exploring **System Design** and **Software Architecture**
+- Developing new projects at **MN Tech Academy**
 
 ---
 
@@ -92,23 +92,42 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 
 - **Built and styled responsive web pages** using HTML, CSS, and JavaScript by converting design mockups into functional front-end markup.
 - **Developed server-side functionality** using Core PHP and MySQL by building forms and handling database queries, resulting in working CRUD features.
-- **Collaborated with the development team** to deliver assigned features on schedule, with no missed deadlines.
+- **Collaborated with the development team** to deliver assigned features on schedule.
 
 ---
 
 ## 🏆 Featured Projects
 
-### **Multi-Vendor Grocery App (Refactoring)**
+### 🛒 **Cartify — Multi-Vendor Grocery Web Platform**
 - Refactored a multi-vendor grocery application into a modular architecture.
-- Improved code maintainability, scalability, and performance.
-- **Tech Stack**: React, Node.js, PostgreSQL
+- Improved code maintainability, scalability, and performance across high-traffic operations.
+- **Tech Stack**: Kotlin, Jetpack Compose, FastAPI, Supabase, PostgreSQL
 
 ---
 
-### **Custom E-Commerce Platform**
-- Built a full-featured e-commerce platform from scratch.
-- Developed a custom admin panel for complete store management.
-- **Tech Stack**: Next.js, FastAPI, PostgreSQL
+### 🛍️ **Custom E-Commerce Platform**
+- Built a responsive and dynamic e-commerce web application featuring full user management and interactive store features.
+- Developed backend database logic and clean client-side rendering for effortless store interactions.
+- **Tech Stack**: HTML, CSS, JavaScript, Core PHP, MySQL
+
+---
+
+## 📊 GitHub Analytics & Streak Counter
+
+<p align="center">
+  <!-- Live Contribution Activity Graph -->
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sheezaarshad789-coder&theme=react-dark&bg_color=0D1117&color=EE99AC&line=800000&point=EE99AC&area=true&hide_border=false" alt="Shiza's Commit Graph" />
+</p>
+
+<p align="center">
+  <!-- Top Languages Chart -->
+  <img height="185" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sheezaarshad789-coder&layout=compact&theme=dark&hide_border=false&title_color=EE99AC&icon_color=EE99AC&bg_color=0D1117&border_color=800000&text_color=ffffff" alt="Top Languages Chart" />
+  
+  &nbsp;
+
+  <!-- General GitHub Stats Card -->
+  <img height="185" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sheezaarshad789-coder&show_icons=true&theme=dark&hide_border=false&title_color=EE99AC&icon_color=EE99AC&bg_color=0D1117&border_color=800000&text_color=ffffff" alt="GitHub Overall Stats" />
+</p>
 
 ---
 
@@ -116,7 +135,7 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 
 | **Institution** | **Program** | **Duration** |
 |----------------|-------------|--------------|
-| University of Sialkot | BS Information Technology | 2022 - 2026 |
+| **Government College University, Faisalabad (GCUF)** | BS Information Technology | 2022 - 2026 |
 | MN Tech Academy | Full Stack Web Development | 2026 - Present |
 
 ---
@@ -124,15 +143,15 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 ## 🎯 Goals & Aspirations
 
 ### **Short-Term Goals (2026-2027)**
-- [ ] Master the **Full Stack** with modern frameworks
-- [ ] Contribute to **open-source projects**
-- [ ] Build a strong **freelance portfolio**
+- [ ] Master modern Full Stack frameworks like Next.js and FastAPI
+- [ ] Make consistent contributions to high-impact open-source projects
+- [ ] Expand my freelance client portfolio
 
 ### **Long-Term Vision**
-- 🌟 Become a **Senior Full Stack Developer**
-- 🚀 Lead and mentor development teams
-- 🤝 Build a network of like-minded developers
-- 💡 Create products that solve real-world problems
+- 🌟 Reach the level of **Senior Full Stack Developer**
+- 🚀 Lead and mentor engineering teams
+- 🤝 Establish a community for collaborative development
+- 💡 Architect products that simplify complex daily problems
 
 ---
 
@@ -142,7 +161,7 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 - **Frontend**: React, Next.js, JavaScript, HTML5, CSS3
 - **Backend**: FastAPI, Python, Core PHP
 - **Databases**: PostgreSQL, MySQL, Supabase
-- **Mobile**: Kotlin, Jetpack Compose
+- **Additional**: Kotlin, Jetpack Compose
 - **Tools**: Git, GitHub, REST APIs
 
 ### **Soft Skills**
@@ -156,9 +175,9 @@ I'm a **Full Stack Web Developer** and a 2026 IT graduate with a deep passion fo
 ## 🤝 Let's Connect & Collaborate!
 
 I'm excited about:
-- **Freelance Projects** - Web development and architecture
-- **Collaborations** - Interesting projects and open-source contributions
-- **Networking** - Connecting with developers, founders, and teams
+- 🎨 **Standalone Front-End Web Development** — Pixel-perfect UI design, responsive interfaces, and SPA integration.
+- ⚡ **Full-Stack Application Development** — End-to-end web applications built with scalable backend architectures.
+- 🤝 **Networking** — Connecting with fellow developers, founders, and technical leads.
 
 ### 📬 Reach Out!
 <p align="center">
@@ -177,10 +196,10 @@ I'm excited about:
 
 <div align="center">
 
-### 💬 Always happy to talk stack choices, architecture, or what I'm building next!
+### 💬 Let's talk about stack choices, software architecture, or the innovative project you are planning next!
 
-*"The best way to predict the future is to create it."*
+*"Code is not just commands; it's a way to build a better future, one function at a time."*
 
-**⭐ If you like this profile, feel free to star it!**
+**⭐ If you find my profile or projects inspiring, feel free to star them!**
 
 </div>
