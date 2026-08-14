@@ -112,25 +112,6 @@ I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College U
 
 ---
 
-## 📊 GitHub Analytics & Streak Counter
-
-<p align="center">
-  <!-- Live Contribution Activity Graph -->
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sheezaarshad789-coder&theme=react-dark&bg_color=0D1117&color=EE99AC&line=800000&point=EE99AC&area=true&hide_border=false" alt="Shiza's Commit Graph" />
-</p>
-
-<p align="center">
-  <!-- Top Languages Chart -->
-  <img height="185" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sheezaarshad789-coder&layout=compact&theme=dark&hide_border=false&title_color=EE99AC&icon_color=EE99AC&bg_color=0D1117&border_color=800000&text_color=ffffff" alt="Top Languages Chart" />
-  
-  &nbsp;
-
-  <!-- General GitHub Stats Card -->
-  <img height="185" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sheezaarshad789-coder&show_icons=true&theme=dark&hide_border=false&title_color=EE99AC&icon_color=EE99AC&bg_color=0D1117&border_color=800000&text_color=ffffff" alt="GitHub Overall Stats" />
-</p>
-
----
-
 ## 🎓 Education
 
 | **Institution** | **Program** | **Duration** |
