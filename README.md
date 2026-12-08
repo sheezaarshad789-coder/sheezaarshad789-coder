@@ -31,7 +31,7 @@ I build clean, fast, and user-focused web applications — offering both special
 
 <!-- Typing SVG Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=800000&center=true&vCenter=true&width=800&height=65&lines=Full+Stack+Web+Developer;React+%26+Next.js+Specialist;Python+%26+FastAPI+Backend+Developer;Turning+Ideas+into+Scalable+Products;Always+Learning+%26+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=800000¢er=true&vCenter=true&width=800&height=65&lines=Full+Stack+Web+Developer;React+%26+Next.js+Specialist;Python+%26+FastAPI+Backend+Developer;Turning+Ideas+into+Scalable+Products;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 ---
@@ -39,6 +39,9 @@ I build clean, fast, and user-focused web applications — offering both special
 ## 🚀 About Me
 
 I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College University, Faisalabad (GCUF)**. I specialize in crafting seamless user interfaces as a Front-End Developer while also managing complete backend architectures for full-stack projects.
+
+- 🎓 **Certified in:** **Git & GitHub Essentials Workshop by Tech IT Community**
+- 💬 **Ask me about:** **React, Next.js, Version Control, VS Code & Collaborative Workflows**
 
 🎯 **My Mission**: To build robust, high-performance digital solutions that deliver exceptional user experiences. Whether it's crafting a pixel-perfect front-end interface or connecting complete backend systems, I build software that scales.
 
@@ -80,7 +83,7 @@ I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College U
 
 - Advanced patterns in **React** and **Next.js**
 - Building production-ready applications with **FastAPI**
-- Exploring **System Design** and **Software Architecture**
+- Exploring **System Design**, **Software Architecture**, and **Collaborative Git Workflows**
 - Developing new projects at **MN Tech Academy**
 
 ---
@@ -112,12 +115,13 @@ I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College U
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Certifications
 
-| **Institution** | **Program** | **Duration** |
+| **Institution / Organization** | **Program / Certification** | **Duration** |
 |----------------|-------------|--------------|
 | **Government College University, Faisalabad (GCUF)** | BS Information Technology | 2022 - 2026 |
-| MN Tech Academy | Full Stack Web Development | 2026 - Present |
+| **MN Tech Academy** | Full Stack Web Development | 2026 - Present |
+| **Tech IT Community** | Git & GitHub Essentials Workshop | 2026 |
 
 ---
 
@@ -143,7 +147,7 @@ I'm a **Full Stack Web Developer** and a 2026 graduate of **Government College U
 - **Backend**: FastAPI, Python, Core PHP
 - **Databases**: PostgreSQL, MySQL, Supabase
 - **Additional**: Kotlin, Jetpack Compose
-- **Tools**: Git, GitHub, REST APIs
+- **Tools**: Git, GitHub, REST APIs, VS Code
 
 ### **Soft Skills**
 - 📝 **Problem-Solving** - Analytical and detail-oriented
@@ -182,5 +186,7 @@ I'm excited about:
 *"Code is not just commands; it's a way to build a better future, one function at a time."*
 
 **⭐ If you find my profile or projects inspiring, feel free to star them!**
+
+*Empowering through skills — Tech IT Community 💙💚*
 
 </div>
